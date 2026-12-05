@@ -13,6 +13,9 @@ export const SITE = {
   // container and pushes events (form_start, generate_lead) to the dataLayer.
   // Leave empty to keep GTM from loading.
   gtmId: "GTM-TMHTCZNM",
+  // Pre-launch: keep search engines from indexing the staging site.
+  // Set to false when the real fdp.org goes live.
+  noindex: true,
 };
 
 /** Social profiles, shown in the footer. */

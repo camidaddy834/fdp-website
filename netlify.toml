@@ -30,3 +30,11 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# PRE-LAUNCH ONLY — keep the staging site (and PDF/images) out of search
+# engines. Covers non-HTML responses that the <meta robots> tag can't.
+# REMOVE this block at launch (and set SITE.noindex = false).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
